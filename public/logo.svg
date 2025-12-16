@@ -1,0 +1,30 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="95" fill="#16a34a" stroke="#15803d" stroke-width="2"/>
+  
+  <!-- Inner circle -->
+  <circle cx="100" cy="100" r="85" fill="#22c55e"/>
+  
+  <!-- Feed bag shape -->
+  <rect x="60" y="50" width="80" height="100" rx="8" fill="#fbbf24"/>
+  <rect x="60" y="50" width="80" height="20" rx="8" fill="#f59e0b"/>
+  
+  <!-- Feed bag lines -->
+  <line x1="70" y1="80" x2="130" y2="80" stroke="#16a34a" stroke-width="2"/>
+  <line x1="70" y1="95" x2="130" y2="95" stroke="#16a34a" stroke-width="2"/>
+  <line x1="70" y1="110" x2="130" y2="110" stroke="#16a34a" stroke-width="2"/>
+  <line x1="70" y1="125" x2="130" y2="125" stroke="#16a34a" stroke-width="2"/>
+  
+  <!-- Wheat/grain icon -->
+  <g transform="translate(100, 90)">
+    <circle cx="0" cy="-5" r="3" fill="#fbbf24"/>
+    <circle cx="-5" cy="0" r="3" fill="#fbbf24"/>
+    <circle cx="5" cy="0" r="3" fill="#fbbf24"/>
+    <circle cx="0" cy="5" r="3" fill="#fbbf24"/>
+    <circle cx="-3" cy="8" r="2" fill="#fbbf24"/>
+    <circle cx="3" cy="8" r="2" fill="#fbbf24"/>
+  </g>
+  
+  <!-- Company initials -->
+  <text x="100" y="175" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="white">TAF</text>
+</svg>
